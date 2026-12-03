@@ -1,3 +1,22 @@
+OG credit to MrFastFox666 for laying groundwork for bringing G80e into existence for Comma
+
+Repository renamed from sunnypilot to openpilot due to comma installer limitations
+
+Files edited: values.py, fingerprints.py, params.toml, kept OG values and validated against driving logs
+  Will continue to gather logs and fine tune values
+
+Updated Mass from 2280kg to manufacturing spec 2285kg
+
+Updated Radar Flag from HyundaiFlags.RADAR_SCC to HyundaiFlags.CANFD_RADAR_SCC
+
+Firmware ID update, camera software from 1.01 to 1.02 and camera date from 210419 to 220614
+
+Added EPS entry
+
+
+
+
+
 ![](https://user-images.githubusercontent.com/47793918/233812617-beab2e71-57b9-479e-8bff-c3931347ca40.png)
 
 ## 🌞 What is sunnypilot?
